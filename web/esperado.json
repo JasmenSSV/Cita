@@ -1,0 +1,1922 @@
+{
+ "fragmentos": 59,
+ "por_doc": {
+  "ley": 35,
+  "reglamento": 24
+ },
+ "articulos": {
+  "ley": 29,
+  "reglamento": 23
+ },
+ "paginas": {
+  "ley": 9,
+  "reglamento": 6
+ },
+ "evaluacion": {
+  "total": 30,
+  "ok": 27,
+  "respuestas": {
+   "total": 25,
+   "ok": 24
+  },
+  "rechazos": {
+   "total": 5,
+   "ok": 3
+  }
+ },
+ "respuestas": {
+  "¿Qué derechos tiene el titular de los datos personales?": {
+   "estado": "ok",
+   "notas": [
+    "F-045",
+    "F-043",
+    "F-022"
+   ],
+   "traza": [
+    [
+     "F-045",
+     10.169,
+     true
+    ],
+    [
+     "F-043",
+     10.073,
+     true
+    ],
+    [
+     "F-022",
+     9.471,
+     true
+    ],
+    [
+     "F-023",
+     7.733,
+     false
+    ],
+    [
+     "F-021",
+     5.953,
+     false
+    ],
+    [
+     "F-049",
+     5.554,
+     false
+    ],
+    [
+     "F-046",
+     5.063,
+     false
+    ],
+    [
+     "F-019",
+     4.896,
+     false
+    ]
+   ],
+   "desconocidas": [],
+   "tokens": [
+    "derech",
+    "titula",
+    "datos",
+    "person",
+    "inform",
+    "acceso",
+    "rectif",
+    "supres",
+    "oposic"
+   ],
+   "textos": [
+    "El ejercicio de los derechos de información, acceso, rectificación, cancelación y oposición es gratuito.",
+    "Los derechos de información, acceso, rectificación, cancelación y oposición se ejercen mediante una solicitud dirigida al titular del banco de datos.",
+    "El titular de datos personales tiene derecho a la actualización, inclusión, rectificación y supresión de sus datos personales materia de tratamiento, cuando estos sean parcial o totalmente inexactos, incompletos, cuando se hubiere advertido omisión, error o falsedad."
+   ]
+  },
+  "¿Qué es un dato personal?": {
+   "estado": "ok",
+   "notas": [
+    "F-002"
+   ],
+   "traza": [
+    [
+     "F-002",
+     5.293,
+     true
+    ],
+    [
+     "F-006",
+     0.919,
+     false
+    ],
+    [
+     "F-033",
+     0.89,
+     false
+    ],
+    [
+     "F-026",
+     0.85,
+     false
+    ],
+    [
+     "F-016",
+     0.813,
+     false
+    ],
+    [
+     "F-007",
+     0.773,
+     false
+    ],
+    [
+     "F-012",
+     0.748,
+     false
+    ],
+    [
+     "F-013",
+     0.748,
+     false
+    ]
+   ],
+   "desconocidas": [],
+   "tokens": [
+    "dato",
+    "person"
+   ],
+   "textos": [
+    "Dato personal es toda información sobre una persona natural que la identifica o la hace identificable a través de medios que pueden ser razonablemente utilizados."
+   ]
+  },
+  "¿Qué se considera un dato sensible?": {
+   "estado": "ok",
+   "notas": [
+    "F-002",
+    "F-059",
+    "F-055"
+   ],
+   "traza": [
+    [
+     "F-002",
+     4.481,
+     true
+    ],
+    [
+     "F-059",
+     3.801,
+     true
+    ],
+    [
+     "F-055",
+     3.797,
+     true
+    ],
+    [
+     "F-003",
+     2.695,
+     false
+    ],
+    [
+     "F-054",
+     2.642,
+     false
+    ],
+    [
+     "F-001",
+     0.0,
+     false
+    ],
+    [
+     "F-004",
+     0.0,
+     false
+    ],
+    [
+     "F-005",
+     0.0,
+     false
+    ]
+   ],
+   "desconocidas": [],
+   "tokens": [
+    "consid",
+    "dato",
+    "sensib"
+   ],
+   "textos": [
+    "Dato personal es toda información sobre una persona natural que la identifica o la hace identificable a través de medios que pueden ser razonablemente utilizados.",
+    "Para fijar la multa se considera la gravedad del daño al titular, el beneficio obtenido con la infracción, la reincidencia, la conducta del infractor al reconocer la falta y si adoptó medidas para corregirla.",
+    "El tratamiento de datos sensibles requiere un consentimiento que además conste por escrito, mediante firma manuscrita, firma digital o un mecanismo equivalente que permita acreditarlo."
+   ]
+  },
+  "¿La ley se aplica a los datos que guarda una persona para uso doméstico?": {
+   "estado": "ok",
+   "notas": [
+    "F-006"
+   ],
+   "traza": [
+    [
+     "F-006",
+     11.932,
+     true
+    ],
+    [
+     "F-005",
+     6.423,
+     false
+    ],
+    [
+     "F-018",
+     4.261,
+     false
+    ],
+    [
+     "F-052",
+     3.913,
+     false
+    ],
+    [
+     "F-024",
+     3.497,
+     false
+    ],
+    [
+     "F-028",
+     2.948,
+     false
+    ],
+    [
+     "F-001",
+     2.769,
+     false
+    ],
+    [
+     "F-007",
+     2.583,
+     false
+    ]
+   ],
+   "desconocidas": [],
+   "tokens": [
+    "ley",
+    "aplica",
+    "datos",
+    "guarda",
+    "person",
+    "uso",
+    "domest"
+   ],
+   "textos": [
+    "La ley no se aplica a los datos personales que una persona natural mantiene para fines exclusivamente personales o domésticos."
+   ]
+  },
+  "¿Cómo debe ser el consentimiento para tratar mis datos?": {
+   "estado": "ok",
+   "notas": [
+    "F-037",
+    "F-036"
+   ],
+   "traza": [
+    [
+     "F-037",
+     5.374,
+     true
+    ],
+    [
+     "F-036",
+     4.969,
+     true
+    ],
+    [
+     "F-008",
+     3.02,
+     false
+    ],
+    [
+     "F-040",
+     2.805,
+     false
+    ],
+    [
+     "F-014",
+     2.693,
+     false
+    ],
+    [
+     "F-038",
+     2.506,
+     false
+    ],
+    [
+     "F-015",
+     2.318,
+     false
+    ],
+    [
+     "F-055",
+     2.308,
+     false
+    ]
+   ],
+   "desconocidas": [],
+   "tokens": [
+    "consen",
+    "tratar",
+    "datos"
+   ],
+   "textos": [
+    "Para tratar datos personales de menores de edad se requiere el consentimiento de sus padres o tutores.",
+    "El consentimiento para tratar datos personales debe ser libre, previo, expreso, inequívoco e informado."
+   ]
+  },
+  "¿Puedo pedir que corrijan mis datos si están mal?": {
+   "estado": "ok",
+   "notas": [
+    "F-050"
+   ],
+   "traza": [
+    [
+     "F-050",
+     14.333,
+     true
+    ],
+    [
+     "F-022",
+     6.047,
+     false
+    ],
+    [
+     "F-058",
+     2.864,
+     false
+    ],
+    [
+     "F-049",
+     2.807,
+     false
+    ],
+    [
+     "F-051",
+     2.64,
+     false
+    ],
+    [
+     "F-023",
+     2.428,
+     false
+    ],
+    [
+     "F-047",
+     2.341,
+     false
+    ],
+    [
+     "F-045",
+     2.28,
+     false
+    ]
+   ],
+   "desconocidas": [
+    "mal"
+   ],
+   "tokens": [
+    "pedir",
+    "corrij",
+    "datos",
+    "mal",
+    "rectif",
+    "inexac",
+    "inexac"
+   ],
+   "textos": [
+    "El titular puede pedir que se corrijan sus datos inexactos o incompletos."
+   ]
+  },
+  "¿Qué información me deben dar antes de recopilar mis datos?": {
+   "estado": "ok",
+   "notas": [
+    "F-039"
+   ],
+   "traza": [
+    [
+     "F-039",
+     8.019,
+     true
+    ],
+    [
+     "F-019",
+     3.966,
+     false
+    ],
+    [
+     "F-034",
+     3.855,
+     false
+    ],
+    [
+     "F-021",
+     3.775,
+     false
+    ],
+    [
+     "F-009",
+     2.861,
+     false
+    ],
+    [
+     "F-010",
+     2.339,
+     false
+    ],
+    [
+     "F-007",
+     2.174,
+     false
+    ],
+    [
+     "F-048",
+     2.169,
+     false
+    ]
+   ],
+   "desconocidas": [],
+   "tokens": [
+    "inform",
+    "dar",
+    "antes",
+    "recopi",
+    "datos"
+   ],
+   "textos": [
+    "La información que se brinda al titular antes de recopilar sus datos debe ser clara y sencilla y estar a su disposición desde el primer contacto."
+   ]
+  },
+  "¿Puedo saber para qué usan mis datos y quién los obtuvo?": {
+   "estado": "ok",
+   "notas": [
+    "F-021",
+    "F-039",
+    "F-019"
+   ],
+   "traza": [
+    [
+     "F-021",
+     6.582,
+     true
+    ],
+    [
+     "F-039",
+     4.449,
+     true
+    ],
+    [
+     "F-019",
+     3.966,
+     true
+    ],
+    [
+     "F-046",
+     3.852,
+     false
+    ],
+    [
+     "F-009",
+     3.826,
+     false
+    ],
+    [
+     "F-049",
+     3.823,
+     false
+    ],
+    [
+     "F-045",
+     3.589,
+     false
+    ],
+    [
+     "F-043",
+     3.518,
+     false
+    ]
+   ],
+   "desconocidas": [
+    "obtuvo",
+    "saber",
+    "usan"
+   ],
+   "tokens": [
+    "saber",
+    "usan",
+    "datos",
+    "obtuvo",
+    "acceso",
+    "inform",
+    "tratam",
+    "recopi"
+   ],
+   "textos": [
+    "El titular de datos personales tiene derecho a obtener la información que sobre sí mismo sea objeto de tratamiento en bancos de datos de administración pública o privada, la forma en que sus datos fueron recopilados, las razones que motivaron su recopilación y a solicitud de quién se hizo.",
+    "La información que se brinda al titular antes de recopilar sus datos debe ser clara y sencilla y estar a su disposición desde el primer contacto.",
+    "El titular de datos personales tiene derecho a ser informado en forma detallada, sencilla, expresa, inequívoca y previa a su recopilación, sobre la finalidad para la que sus datos serán tratados y quiénes son o pueden ser sus destinatarios."
+   ]
+  },
+  "¿Cuándo no se necesita mi consentimiento?": {
+   "estado": "ok",
+   "notas": [
+    "F-052",
+    "F-037",
+    "F-015"
+   ],
+   "traza": [
+    [
+     "F-052",
+     5.303,
+     true
+    ],
+    [
+     "F-037",
+     5.239,
+     true
+    ],
+    [
+     "F-015",
+     4.695,
+     true
+    ],
+    [
+     "F-055",
+     4.458,
+     false
+    ],
+    [
+     "F-041",
+     4.108,
+     false
+    ],
+    [
+     "F-008",
+     2.862,
+     false
+    ],
+    [
+     "F-038",
+     2.362,
+     false
+    ],
+    [
+     "F-036",
+     2.221,
+     false
+    ]
+   ],
+   "desconocidas": [],
+   "tokens": [
+    "necesi",
+    "consen",
+    "requie"
+   ],
+   "textos": [
+    "También puede oponerse al uso de sus datos con fines de publicidad o de prospección comercial, sin necesidad de justificar el motivo.",
+    "Para tratar datos personales de menores de edad se requiere el consentimiento de sus padres o tutores.",
+    "No se requiere el consentimiento del titular cuando los datos se recopilan para ejercer funciones de las entidades públicas, cuando están contenidos en fuentes accesibles al público, cuando son necesarios para ejecutar una relación contractual en la que el titular es parte o cuando una ley lo autoriza."
+   ]
+  },
+  "¿Se pueden enviar mis datos a otro país?": {
+   "estado": "ok",
+   "notas": [
+    "F-016",
+    "F-042",
+    "F-024"
+   ],
+   "traza": [
+    [
+     "F-016",
+     8.171,
+     true
+    ],
+    [
+     "F-042",
+     8.081,
+     true
+    ],
+    [
+     "F-024",
+     6.082,
+     true
+    ],
+    [
+     "F-048",
+     4.436,
+     false
+    ],
+    [
+     "F-041",
+     3.476,
+     false
+    ],
+    [
+     "F-019",
+     2.485,
+     false
+    ],
+    [
+     "F-005",
+     2.434,
+     false
+    ],
+    [
+     "F-020",
+     2.163,
+     false
+    ]
+   ],
+   "desconocidas": [
+    "enviar",
+    "otro"
+   ],
+   "tokens": [
+    "enviar",
+    "datos",
+    "otro",
+    "pais",
+    "transf",
+    "transf",
+    "sumini",
+    "transf",
+    "destin"
+   ],
+   "textos": [
+    "El titular del banco de datos personales y el encargado del tratamiento solo pueden realizar flujo transfronterizo de datos personales si el país destinatario mantiene niveles de protección adecuados conforme a la ley.",
+    "El flujo transfronterizo es posible cuando el país destinatario ofrece un nivel adecuado de protección o cuando el receptor se obliga contractualmente a garantizarlo.",
+    "El titular de datos personales tiene derecho a impedir que estos sean suministrados, especialmente cuando ello afecte sus derechos fundamentales."
+   ]
+  },
+  "¿En cuántos días deben responder una solicitud de acceso?": {
+   "estado": "ok",
+   "notas": [
+    "F-046"
+   ],
+   "traza": [
+    [
+     "F-046",
+     18.647,
+     true
+    ],
+    [
+     "F-047",
+     12.699,
+     false
+    ],
+    [
+     "F-053",
+     6.44,
+     false
+    ],
+    [
+     "F-044",
+     4.805,
+     false
+    ],
+    [
+     "F-049",
+     4.581,
+     false
+    ],
+    [
+     "F-056",
+     3.934,
+     false
+    ],
+    [
+     "F-043",
+     3.855,
+     false
+    ],
+    [
+     "F-021",
+     3.708,
+     false
+    ]
+   ],
+   "desconocidas": [
+    "dias"
+   ],
+   "tokens": [
+    "respon",
+    "solici",
+    "acceso",
+    "plazo",
+    "dias",
+    "habile",
+    "solici",
+    "respue",
+    "plazo"
+   ],
+   "textos": [
+    "El plazo para responder el derecho de acceso es de veinte días hábiles."
+   ]
+  },
+  "¿Cuánto tiempo tienen para responder una solicitud de rectificación?": {
+   "estado": "ok",
+   "notas": [
+    "F-047"
+   ],
+   "traza": [
+    [
+     "F-047",
+     14.209,
+     true
+    ],
+    [
+     "F-046",
+     11.468,
+     false
+    ],
+    [
+     "F-053",
+     6.44,
+     false
+    ],
+    [
+     "F-050",
+     5.535,
+     false
+    ],
+    [
+     "F-057",
+     5.132,
+     false
+    ],
+    [
+     "F-044",
+     4.805,
+     false
+    ],
+    [
+     "F-020",
+     4.652,
+     false
+    ],
+    [
+     "F-048",
+     4.652,
+     false
+    ]
+   ],
+   "desconocidas": [],
+   "tokens": [
+    "tiempo",
+    "respon",
+    "solici",
+    "rectif",
+    "plazo",
+    "solici",
+    "respue",
+    "plazo"
+   ],
+   "textos": [
+    "El plazo máximo para responder las solicitudes de rectificación, cancelación y oposición es de diez días hábiles."
+   ]
+  },
+  "¿Cuánto cuesta ejercer mis derechos?": {
+   "estado": "ok",
+   "notas": [
+    "F-045",
+    "F-043"
+   ],
+   "traza": [
+    [
+     "F-045",
+     17.494,
+     true
+    ],
+    [
+     "F-043",
+     12.872,
+     true
+    ],
+    [
+     "F-022",
+     8.27,
+     false
+    ],
+    [
+     "F-023",
+     7.595,
+     false
+    ],
+    [
+     "F-020",
+     6.174,
+     false
+    ],
+    [
+     "F-046",
+     5.063,
+     false
+    ],
+    [
+     "F-047",
+     4.858,
+     false
+    ],
+    [
+     "F-049",
+     4.843,
+     false
+    ]
+   ],
+   "desconocidas": [
+    "cuesta"
+   ],
+   "tokens": [
+    "cuesta",
+    "ejerce",
+    "derech",
+    "gratui",
+    "costos",
+    "inform",
+    "acceso",
+    "rectif",
+    "supres",
+    "oposic"
+   ],
+   "textos": [
+    "El ejercicio de los derechos de información, acceso, rectificación, cancelación y oposición es gratuito.",
+    "Los derechos de información, acceso, rectificación, cancelación y oposición se ejercen mediante una solicitud dirigida al titular del banco de datos."
+   ]
+  },
+  "¿Puedo oponerme a recibir publicidad?": {
+   "estado": "ok",
+   "notas": [
+    "F-052"
+   ],
+   "traza": [
+    [
+     "F-052",
+     14.42,
+     true
+    ],
+    [
+     "F-044",
+     3.643,
+     false
+    ],
+    [
+     "F-015",
+     3.334,
+     false
+    ],
+    [
+     "F-025",
+     3.139,
+     false
+    ],
+    [
+     "F-005",
+     2.41,
+     false
+    ],
+    [
+     "F-033",
+     2.312,
+     false
+    ],
+    [
+     "F-021",
+     2.179,
+     false
+    ],
+    [
+     "F-001",
+     0.0,
+     false
+    ]
+   ],
+   "desconocidas": [],
+   "tokens": [
+    "oponer",
+    "recibi",
+    "public",
+    "prospe",
+    "comerc"
+   ],
+   "textos": [
+    "También puede oponerse al uso de sus datos con fines de publicidad o de prospección comercial, sin necesidad de justificar el motivo."
+   ]
+  },
+  "¿Qué pasa si me niegan el ejercicio de mis derechos?": {
+   "estado": "ok",
+   "notas": [
+    "F-053",
+    "F-045",
+    "F-043"
+   ],
+   "traza": [
+    [
+     "F-053",
+     14.128,
+     true
+    ],
+    [
+     "F-045",
+     12.825,
+     true
+    ],
+    [
+     "F-043",
+     12.596,
+     true
+    ],
+    [
+     "F-022",
+     8.27,
+     false
+    ],
+    [
+     "F-027",
+     8.057,
+     false
+    ],
+    [
+     "F-023",
+     7.595,
+     false
+    ],
+    [
+     "F-046",
+     5.063,
+     false
+    ],
+    [
+     "F-047",
+     4.858,
+     false
+    ]
+   ],
+   "desconocidas": [
+    "niegan",
+    "pasa"
+   ],
+   "tokens": [
+    "pasa",
+    "niegan",
+    "ejerci",
+    "derech",
+    "denieg",
+    "denega",
+    "reclam",
+    "inform",
+    "acceso",
+    "rectif",
+    "supres",
+    "oposic"
+   ],
+   "textos": [
+    "Si el titular del banco de datos no responde en el plazo o deniega la solicitud, el titular puede presentar una reclamación ante la Autoridad Nacional de Protección de Datos Personales.",
+    "El ejercicio de los derechos de información, acceso, rectificación, cancelación y oposición es gratuito.",
+    "Los derechos de información, acceso, rectificación, cancelación y oposición se ejercen mediante una solicitud dirigida al titular del banco de datos."
+   ]
+  },
+  "¿Cuánto es la multa por una infracción grave?": {
+   "estado": "ok",
+   "notas": [
+    "F-035",
+    "F-059"
+   ],
+   "traza": [
+    [
+     "F-035",
+     8.067,
+     true
+    ],
+    [
+     "F-059",
+     7.422,
+     true
+    ],
+    [
+     "F-034",
+     4.759,
+     false
+    ],
+    [
+     "F-001",
+     0.0,
+     false
+    ],
+    [
+     "F-002",
+     0.0,
+     false
+    ],
+    [
+     "F-003",
+     0.0,
+     false
+    ],
+    [
+     "F-004",
+     0.0,
+     false
+    ],
+    [
+     "F-005",
+     0.0,
+     false
+    ]
+   ],
+   "desconocidas": [
+    "grave"
+   ],
+   "tokens": [
+    "multa",
+    "infrac",
+    "grave"
+   ],
+   "textos": [
+    "Las infracciones leves se sancionan con multa de 0,5 a 5 unidades impositivas tributarias, las graves con multa de más de 5 hasta 50 unidades impositivas tributarias y las muy graves con multa de más de 50 hasta 100 unidades impositivas tributarias.",
+    "Para fijar la multa se considera la gravedad del daño al titular, el beneficio obtenido con la infracción, la reincidencia, la conducta del infractor al reconocer la falta y si adoptó medidas para corregirla."
+   ]
+  },
+  "¿Quién es la autoridad que protege los datos personales?": {
+   "estado": "ok",
+   "notas": [
+    "F-031",
+    "F-032",
+    "F-058"
+   ],
+   "traza": [
+    [
+     "F-031",
+     7.125,
+     true
+    ],
+    [
+     "F-032",
+     6.904,
+     true
+    ],
+    [
+     "F-058",
+     5.011,
+     true
+    ],
+    [
+     "F-053",
+     4.709,
+     false
+    ],
+    [
+     "F-027",
+     4.351,
+     false
+    ],
+    [
+     "F-033",
+     3.856,
+     false
+    ],
+    [
+     "F-005",
+     2.877,
+     false
+    ],
+    [
+     "F-056",
+     2.803,
+     false
+    ]
+   ],
+   "desconocidas": [
+    "proteg"
+   ],
+   "tokens": [
+    "autori",
+    "proteg",
+    "datos",
+    "person",
+    "autori",
+    "nacion"
+   ],
+   "textos": [
+    "El Ministerio de Justicia, a través de su dirección competente, es la Autoridad Nacional de Protección de Datos Personales y ejerce las funciones que la ley le asigna.",
+    "La Autoridad Nacional de Protección de Datos Personales administra y mantiene actualizado el Registro Nacional de Protección de Datos Personales, atiende las reclamaciones de los titulares, fiscaliza el cumplimiento de la ley e impone las sanciones administrativas que correspondan.",
+    "La Autoridad Nacional de Protección de Datos Personales puede fiscalizar de oficio o por denuncia."
+   ]
+  },
+  "¿Hay que inscribir los bancos de datos?": {
+   "estado": "ok",
+   "notas": [
+    "F-033",
+    "F-056"
+   ],
+   "traza": [
+    [
+     "F-033",
+     10.793,
+     true
+    ],
+    [
+     "F-056",
+     9.665,
+     true
+    ],
+    [
+     "F-005",
+     2.805,
+     false
+    ],
+    [
+     "F-054",
+     2.622,
+     false
+    ],
+    [
+     "F-021",
+     2.573,
+     false
+    ],
+    [
+     "F-032",
+     2.541,
+     false
+    ],
+    [
+     "F-004",
+     0.25,
+     false
+    ],
+    [
+     "F-041",
+     0.241,
+     false
+    ]
+   ],
+   "desconocidas": [],
+   "tokens": [
+    "inscri",
+    "bancos",
+    "datos",
+    "inscri",
+    "regist"
+   ],
+   "textos": [
+    "Los bancos de datos personales de administración pública o privada deben inscribirse en el Registro Nacional de Protección de Datos Personales.",
+    "El titular de un banco de datos personales debe solicitar su inscripción en el Registro Nacional de Protección de Datos Personales, indicando su identidad, la finalidad, las medidas de seguridad, las transferencias previstas y el plazo de conservación."
+   ]
+  },
+  "¿Qué es un encargado del tratamiento?": {
+   "estado": "ok",
+   "notas": [
+    "F-040",
+    "F-029",
+    "F-017"
+   ],
+   "traza": [
+    [
+     "F-040",
+     3.996,
+     true
+    ],
+    [
+     "F-029",
+     3.26,
+     true
+    ],
+    [
+     "F-017",
+     3.152,
+     true
+    ],
+    [
+     "F-004",
+     2.905,
+     false
+    ],
+    [
+     "F-012",
+     2.701,
+     false
+    ],
+    [
+     "F-028",
+     2.529,
+     false
+    ],
+    [
+     "F-016",
+     2.426,
+     false
+    ],
+    [
+     "F-024",
+     2.332,
+     false
+    ]
+   ],
+   "desconocidas": [],
+   "tokens": [
+    "encarg",
+    "tratam"
+   ],
+   "textos": [
+    "El encargado del tratamiento solo puede tratar los datos por cuenta del titular del banco de datos y según sus instrucciones.",
+    "El titular del banco de datos personales y el encargado del tratamiento deben efectuar el tratamiento solo previo consentimiento cuando este corresponda, no recopilar datos por medios fraudulentos, desleales o ilícitos, y conservar los datos de forma que se pueda garantizar su seguridad.",
+    "El titular del banco de datos personales y el encargado de su tratamiento deben adoptar las medidas de seguridad apropiadas y acordes con el tratamiento que se vaya a efectuar y con la categoría de datos personales de que se trate."
+   ]
+  },
+  "¿Puedo revocar mi consentimiento?": {
+   "estado": "ok",
+   "notas": [
+    "F-038"
+   ],
+   "traza": [
+    [
+     "F-038",
+     9.294,
+     true
+    ],
+    [
+     "F-008",
+     2.862,
+     false
+    ],
+    [
+     "F-037",
+     2.627,
+     false
+    ],
+    [
+     "F-036",
+     2.221,
+     false
+    ],
+    [
+     "F-015",
+     2.189,
+     false
+    ],
+    [
+     "F-055",
+     2.096,
+     false
+    ],
+    [
+     "F-034",
+     1.582,
+     false
+    ],
+    [
+     "F-052",
+     1.582,
+     false
+    ]
+   ],
+   "desconocidas": [],
+   "tokens": [
+    "revoca",
+    "consen",
+    "revoca"
+   ],
+   "textos": [
+    "El titular puede revocar su consentimiento en cualquier momento."
+   ]
+  },
+  "¿Qué se necesita para tratar datos de menores de edad?": {
+   "estado": "ok",
+   "notas": [
+    "F-037"
+   ],
+   "traza": [
+    [
+     "F-037",
+     23.406,
+     true
+    ],
+    [
+     "F-052",
+     3.913,
+     false
+    ],
+    [
+     "F-040",
+     2.805,
+     false
+    ],
+    [
+     "F-041",
+     2.8,
+     false
+    ],
+    [
+     "F-036",
+     2.747,
+     false
+    ],
+    [
+     "F-014",
+     2.693,
+     false
+    ],
+    [
+     "F-015",
+     2.636,
+     false
+    ],
+    [
+     "F-055",
+     2.573,
+     false
+    ]
+   ],
+   "desconocidas": [],
+   "tokens": [
+    "necesi",
+    "tratar",
+    "datos",
+    "menore",
+    "edad",
+    "requie",
+    "menore",
+    "edad",
+    "padres",
+    "tutore"
+   ],
+   "textos": [
+    "Para tratar datos personales de menores de edad se requiere el consentimiento de sus padres o tutores."
+   ]
+  },
+  "¿Qué debo hacer si pongo cámaras de videovigilancia?": {
+   "estado": "ok",
+   "notas": [
+    "F-057"
+   ],
+   "traza": [
+    [
+     "F-057",
+     14.568,
+     true
+    ],
+    [
+     "F-001",
+     0.0,
+     false
+    ],
+    [
+     "F-002",
+     0.0,
+     false
+    ],
+    [
+     "F-003",
+     0.0,
+     false
+    ],
+    [
+     "F-004",
+     0.0,
+     false
+    ],
+    [
+     "F-005",
+     0.0,
+     false
+    ],
+    [
+     "F-006",
+     0.0,
+     false
+    ],
+    [
+     "F-007",
+     0.0,
+     false
+    ]
+   ],
+   "desconocidas": [
+    "pongo"
+   ],
+   "tokens": [
+    "pongo",
+    "camara",
+    "videov",
+    "videov",
+    "imagen"
+   ],
+   "textos": [
+    "Quien capta imágenes de personas con cámaras de videovigilancia debe informar con un cartel visible que existe una zona vigilada y quién es el responsable."
+   ]
+  },
+  "¿Me pueden indemnizar si usan mal mis datos?": {
+   "estado": "ok",
+   "notas": [
+    "F-028",
+    "F-022"
+   ],
+   "traza": [
+    [
+     "F-028",
+     6.357,
+     true
+    ],
+    [
+     "F-022",
+     3.857,
+     true
+    ],
+    [
+     "F-050",
+     3.793,
+     false
+    ],
+    [
+     "F-017",
+     1.645,
+     false
+    ],
+    [
+     "F-004",
+     1.618,
+     false
+    ],
+    [
+     "F-040",
+     1.422,
+     false
+    ],
+    [
+     "F-051",
+     1.36,
+     false
+    ],
+    [
+     "F-029",
+     1.341,
+     false
+    ]
+   ],
+   "desconocidas": [
+    "mal",
+    "usan"
+   ],
+   "tokens": [
+    "indemn",
+    "usan",
+    "mal",
+    "datos",
+    "indemn",
+    "tratam",
+    "inexac"
+   ],
+   "textos": [
+    "El titular de datos personales que sea afectado a consecuencia del incumplimiento de la ley por el titular o por el encargado del tratamiento de datos personales o por terceros, tiene derecho a obtener la indemnización correspondiente, conforme a ley.",
+    "El titular de datos personales tiene derecho a la actualización, inclusión, rectificación y supresión de sus datos personales materia de tratamiento, cuando estos sean parcial o totalmente inexactos, incompletos, cuando se hubiere advertido omisión, error o falsedad."
+   ]
+  },
+  "¿Pueden decidir algo sobre mí solo con un sistema automático?": {
+   "estado": "ok",
+   "notas": [
+    "F-026"
+   ],
+   "traza": [
+    [
+     "F-026",
+     7.592,
+     true
+    ],
+    [
+     "F-017",
+     1.45,
+     false
+    ],
+    [
+     "F-004",
+     1.369,
+     false
+    ],
+    [
+     "F-040",
+     1.23,
+     false
+    ],
+    [
+     "F-051",
+     1.177,
+     false
+    ],
+    [
+     "F-029",
+     1.112,
+     false
+    ],
+    [
+     "F-010",
+     1.067,
+     false
+    ],
+    [
+     "F-008",
+     1.013,
+     false
+    ]
+   ],
+   "desconocidas": [
+    "automa",
+    "decidi",
+    "sistem"
+   ],
+   "tokens": [
+    "decidi",
+    "sistem",
+    "automa",
+    "decisi",
+    "automa",
+    "tratam",
+    "evalua"
+   ],
+   "textos": [
+    "El titular de datos personales tiene derecho a no verse sometido a una decisión con efectos jurídicos sobre él o que le afecte de manera significativa, sustentada únicamente en un tratamiento de datos personales destinado a evaluar determinados aspectos de su personalidad o conducta."
+   ]
+  },
+  "¿Qué medidas de seguridad debe tomar quien guarda datos personales?": {
+   "estado": "ok",
+   "notas": [
+    "F-054",
+    "F-012",
+    "F-017"
+   ],
+   "traza": [
+    [
+     "F-054",
+     7.133,
+     true
+    ],
+    [
+     "F-012",
+     6.69,
+     true
+    ],
+    [
+     "F-017",
+     6.454,
+     true
+    ],
+    [
+     "F-056",
+     5.213,
+     false
+    ],
+    [
+     "F-011",
+     5.013,
+     false
+    ],
+    [
+     "F-018",
+     4.261,
+     false
+    ],
+    [
+     "F-029",
+     2.617,
+     false
+    ],
+    [
+     "F-059",
+     2.29,
+     false
+    ]
+   ],
+   "desconocidas": [
+    "tomar"
+   ],
+   "tokens": [
+    "medida",
+    "seguri",
+    "tomar",
+    "guarda",
+    "datos",
+    "person"
+   ],
+   "textos": [
+    "El titular del banco de datos debe documentar las medidas de seguridad: control de acceso, registro de quién consulta los datos, gestión de copias de respaldo y medidas para el transporte de los soportes.",
+    "El titular del banco de datos personales y el encargado del tratamiento deben adoptar las medidas técnicas, organizativas y legales necesarias para garantizar la seguridad de los datos personales.",
+    "El titular del banco de datos personales y el encargado de su tratamiento deben adoptar las medidas de seguridad apropiadas y acordes con el tratamiento que se vaya a efectuar y con la categoría de datos personales de que se trate."
+   ]
+  },
+  "¿Cuánto cuesta una multa por incumplir la ley de protección al consumidor?": {
+   "estado": "ok",
+   "notas": [
+    "F-045",
+    "F-028",
+    "F-035"
+   ],
+   "traza": [
+    [
+     "F-045",
+     8.003,
+     true
+    ],
+    [
+     "F-028",
+     5.762,
+     true
+    ],
+    [
+     "F-035",
+     5.26,
+     true
+    ],
+    [
+     "F-031",
+     3.944,
+     false
+    ],
+    [
+     "F-001",
+     3.845,
+     false
+    ],
+    [
+     "F-014",
+     3.679,
+     false
+    ],
+    [
+     "F-032",
+     3.503,
+     false
+    ],
+    [
+     "F-038",
+     3.423,
+     false
+    ]
+   ],
+   "desconocidas": [
+    "consum",
+    "cuesta"
+   ],
+   "tokens": [
+    "cuesta",
+    "multa",
+    "incump",
+    "ley",
+    "protec",
+    "consum",
+    "gratui",
+    "costos"
+   ],
+   "textos": [
+    "El titular del banco de datos puede cobrar solo los costos de reproducción cuando el titular pida copias, sin superar el costo de reproducción.",
+    "El titular de datos personales que sea afectado a consecuencia del incumplimiento de la ley por el titular o por el encargado del tratamiento de datos personales o por terceros, tiene derecho a obtener la indemnización correspondiente, conforme a ley.",
+    "Las infracciones leves se sancionan con multa de 0,5 a 5 unidades impositivas tributarias, las graves con multa de más de 5 hasta 50 unidades impositivas tributarias y las muy graves con multa de más de 50 hasta 100 unidades impositivas tributarias."
+   ]
+  },
+  "¿Cuál es el plazo para presentar una demanda laboral por despido?": {
+   "estado": "rechazo",
+   "notas": [],
+   "traza": [
+    [
+     "F-053",
+     5.72,
+     false
+    ],
+    [
+     "F-046",
+     3.346,
+     false
+    ],
+    [
+     "F-047",
+     2.341,
+     false
+    ],
+    [
+     "F-023",
+     2.29,
+     false
+    ],
+    [
+     "F-056",
+     2.151,
+     false
+    ],
+    [
+     "F-051",
+     2.108,
+     false
+    ],
+    [
+     "F-001",
+     0.0,
+     false
+    ],
+    [
+     "F-002",
+     0.0,
+     false
+    ]
+   ],
+   "desconocidas": [
+    "demand",
+    "despid",
+    "labora"
+   ],
+   "tokens": [
+    "plazo",
+    "presen",
+    "demand",
+    "labora",
+    "despid"
+   ],
+   "textos": []
+  },
+  "¿Cómo se calcula el impuesto a la renta de una empresa?": {
+   "estado": "rechazo",
+   "notas": [],
+   "traza": [
+    [
+     "F-001",
+     0.0,
+     false
+    ],
+    [
+     "F-002",
+     0.0,
+     false
+    ],
+    [
+     "F-003",
+     0.0,
+     false
+    ],
+    [
+     "F-004",
+     0.0,
+     false
+    ],
+    [
+     "F-005",
+     0.0,
+     false
+    ],
+    [
+     "F-006",
+     0.0,
+     false
+    ],
+    [
+     "F-007",
+     0.0,
+     false
+    ],
+    [
+     "F-008",
+     0.0,
+     false
+    ]
+   ],
+   "desconocidas": [
+    "calcul",
+    "empres",
+    "impues",
+    "renta"
+   ],
+   "tokens": [
+    "calcul",
+    "impues",
+    "renta",
+    "empres"
+   ],
+   "textos": []
+  },
+  "¿Qué dice la ley europea de protección de datos sobre el derecho al olvido?": {
+   "estado": "ok",
+   "notas": [
+    "F-001",
+    "F-031",
+    "F-027"
+   ],
+   "traza": [
+    [
+     "F-001",
+     5.651,
+     true
+    ],
+    [
+     "F-031",
+     4.142,
+     true
+    ],
+    [
+     "F-027",
+     4.096,
+     true
+    ],
+    [
+     "F-014",
+     3.865,
+     false
+    ],
+    [
+     "F-028",
+     3.849,
+     false
+    ],
+    [
+     "F-032",
+     3.681,
+     false
+    ],
+    [
+     "F-016",
+     3.191,
+     false
+    ],
+    [
+     "F-053",
+     2.872,
+     false
+    ]
+   ],
+   "desconocidas": [
+    "dice",
+    "europe",
+    "olvido"
+   ],
+   "tokens": [
+    "dice",
+    "ley",
+    "europe",
+    "protec",
+    "datos",
+    "derech",
+    "olvido"
+   ],
+   "textos": [
+    "La ley tiene por objeto garantizar el derecho fundamental a la protección de los datos personales, que reconoce la Constitución, mediante su adecuado tratamiento y con respeto de los demás derechos fundamentales.",
+    "El Ministerio de Justicia, a través de su dirección competente, es la Autoridad Nacional de Protección de Datos Personales y ejerce las funciones que la ley le asigna.",
+    "En caso de que el titular o el encargado del banco de datos personales deniegue al titular de datos personales, total o parcialmente, el ejercicio de los derechos establecidos en la ley, este puede recurrir ante la Autoridad Nacional de Protección de Datos Personales en vía de reclamación o al Poder Judicial para los efectos de la acción de hábeas data."
+   ]
+  },
+  "¿Dónde puedo comprar un seguro de salud?": {
+   "estado": "rechazo",
+   "notas": [],
+   "traza": [
+    [
+     "F-003",
+     3.014,
+     false
+    ],
+    [
+     "F-055",
+     2.898,
+     false
+    ],
+    [
+     "F-001",
+     0.0,
+     false
+    ],
+    [
+     "F-002",
+     0.0,
+     false
+    ],
+    [
+     "F-004",
+     0.0,
+     false
+    ],
+    [
+     "F-005",
+     0.0,
+     false
+    ],
+    [
+     "F-006",
+     0.0,
+     false
+    ],
+    [
+     "F-007",
+     0.0,
+     false
+    ]
+   ],
+   "desconocidas": [
+    "compra",
+    "seguro"
+   ],
+   "tokens": [
+    "compra",
+    "seguro",
+    "salud"
+   ],
+   "textos": []
+  }
+ }
+}
